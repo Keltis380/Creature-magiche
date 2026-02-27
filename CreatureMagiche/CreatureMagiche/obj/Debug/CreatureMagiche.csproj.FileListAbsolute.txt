@@ -1,0 +1,6 @@
+C:\Users\User\Desktop\CreatureMagiche\CreatureMagiche\bin\Debug\CreatureMagiche.exe
+C:\Users\User\Desktop\CreatureMagiche\CreatureMagiche\bin\Debug\CreatureMagiche.pdb
+C:\Users\User\Desktop\CreatureMagiche\CreatureMagiche\obj\Debug\CreatureMagiche.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\CreatureMagiche\CreatureMagiche\obj\Debug\CreatureMagiche.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\CreatureMagiche\CreatureMagiche\obj\Debug\CreatureMagiche.exe
+C:\Users\User\Desktop\CreatureMagiche\CreatureMagiche\obj\Debug\CreatureMagiche.pdb
